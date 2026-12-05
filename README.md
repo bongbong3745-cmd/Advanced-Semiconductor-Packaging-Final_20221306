@@ -1,6 +1,11 @@
 # Advanced-Semiconductor-Packaging-Final_20221306
 첨단 패키징 기말 대체 과제 (20221306 이재봉, 20221326 이한결)
 
+> [!IMPORTANT]
+> 메인 파일 (MAIN): [cad/addon/tc_bonder_assy_addon.SLDASM](cad/addon/tc_bonder_assy_addon.SLDASM) - 최종 완성 장비. 이 파일부터 여세요.
+
+`cad` 폴더 전체를 함께 내려받아야 합니다. 파일을 옮기거나 이름을 바꾸지 마세요 (어셈블리 참조가 끊어집니다). 계층 구조: [00_START_HERE.md](00_START_HERE.md)
+
 ## 교육용 데스크톱 TC 본더 (Thermo-Compression Bonder) 3D CAD
 
 교육용 데스크톱 열압착(TC) 본더의 SolidWorks 모델입니다.
@@ -23,14 +28,16 @@
 ```
 .
 ├── README.md                    이 파일
+├── 00_START_HERE.md             메인 파일 링크, 어셈블리 계층, 폴더 역할
 ├── cad/                         SolidWorks 파트·어셈블리·도면 (폴더 구조 그대로 유지)
-│   ├── *.SLDPRT / *.SLDASM      기본 설계 파트와 하위 어셈블리 (frame, lower_stage, x/y 축, z 헤드)
-│   ├── tc_bonder_assy.SLDASM    기본 설계 전체 어셈블리 (애드온 이전)
+│   ├── *.SLDPRT / *.SLDASM      기본 설계 파트와 하위 어셈블리 (frame, lower_stage, x/y 축)
+│   ├── tc_bonder_assy.SLDASM    메인 아님: addon 이전 기본 설계 버전
+│   ├── z_head_assy.SLDASM       메인 아님: addon 이전 Z 헤드
 │   ├── tc_bonder_assy.SLDDRW    기본 설계 3면도
-│   ├── sim_stack_assy.SLDASM    해석 전용 (추후 열해석용으로 보관, 최종 장비 아님)
+│   ├── sim_stack_assy.SLDASM    메인 아님: 열해석용 단순화 모델, 최종 장비 아님
 │   ├── archive/                 기본 설계 파트의 이전 버전 (*_v1)
 │   └── addon/                   칩 픽업 + 광학계 애드온, 최종 어셈블리 포함
-│       ├── tc_bonder_assy_addon.SLDASM   ★ 최종 전체 어셈블리
+│       ├── tc_bonder_assy_addon.SLDASM   ★ (메인) 최종 완성 장비 전체 어셈블리
 │       ├── z_head_assy_addon.SLDASM      애드온 반영 Z 헤드
 │       ├── archive/             대체된 이전 버전 (pick_pad_v1)
 │       └── test/                간섭 시험용 어셈블리 (S1~S6, 강체 그룹, 시선 시험체)

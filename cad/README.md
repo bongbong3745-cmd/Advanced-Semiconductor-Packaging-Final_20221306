@@ -1,5 +1,7 @@
 # cad 폴더
 
+**메인 파일은 [cad/addon/tc_bonder_assy_addon.SLDASM](addon/tc_bonder_assy_addon.SLDASM)** (최종 완성 장비)
+
 SolidWorks 파트(`.SLDPRT`), 어셈블리(`.SLDASM`), 도면(`.SLDDRW`)입니다. 파일 이름 = 파트 이름 (COMSOL 선택 이름과 같음).
 
 > **어셈블리는 `cad` 폴더 전체가 함께 있어야 열립니다.** 애드온 어셈블리는 `cad/`의 기본 파트를, 기본 어셈블리는 하위 어셈블리를 참조합니다. 파일 이름을 바꾸거나 폴더를 옮기지 마세요.
