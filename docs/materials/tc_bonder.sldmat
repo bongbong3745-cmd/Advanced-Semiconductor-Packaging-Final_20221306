@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- TC bonder v2.1 custom materials. SI units: Pa, kg/m^3, 1/K, W/(m.K), J/(kg.K).
+     Approximate values: confirm with supplier datasheets. -->
+<mstns:materials xmlns:mstns="http://www.solidworks.com/sldmaterials" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:sldcolorswatch="http://www.solidworks.com/sldcolorswatch" version="2008.03">
+  <classification name="TC_bonder">
+    <material name="Invar36" description="Fe-36Ni, CTE valid below ~230 C. Datasheet check required.">
+      <physicalproperties>
+        <EX displayname="Elastic Modulus" value="141000000000"/>
+        <NUXY displayname="Poisson's Ratio" value="0.26"/>
+        <GXY displayname="Shear Modulus" value="55952380952"/>
+        <DENS displayname="Mass Density" value="8050"/>
+        <ALPX displayname="Thermal Expansion Coefficient" value="1.2e-006"/>
+        <KX displayname="Thermal Conductivity" value="10"/>
+        <C displayname="Specific Heat" value="515"/>
+      </physicalproperties>
+    </material>
+    <material name="FusedSilica" description="Fused quartz. Datasheet check required.">
+      <physicalproperties>
+        <EX displayname="Elastic Modulus" value="72000000000"/>
+        <NUXY displayname="Poisson's Ratio" value="0.17"/>
+        <GXY displayname="Shear Modulus" value="30769230769"/>
+        <DENS displayname="Mass Density" value="2200"/>
+        <ALPX displayname="Thermal Expansion Coefficient" value="5.5e-007"/>
+        <KX displayname="Thermal Conductivity" value="1.4"/>
+        <C displayname="Specific Heat" value="740"/>
+      </physicalproperties>
+    </material>
+    <material name="Copper_C1100" description="ETP copper. Datasheet check required.">
+      <physicalproperties>
+        <EX displayname="Elastic Modulus" value="117000000000"/>
+        <NUXY displayname="Poisson's Ratio" value="0.34"/>
+        <GXY displayname="Shear Modulus" value="43656716418"/>
+        <DENS displayname="Mass Density" value="8960"/>
+        <ALPX displayname="Thermal Expansion Coefficient" value="1.7e-005"/>
+        <KX displayname="Thermal Conductivity" value="390"/>
+        <C displayname="Specific Heat" value="385"/>
+      </physicalproperties>
+    </material>
+    <material name="Al6061" description="Al 6061-T6. Datasheet check required.">
+      <physicalproperties>
+        <EX displayname="Elastic Modulus" value="69000000000"/>
+        <NUXY displayname="Poisson's Ratio" value="0.33"/>
+        <GXY displayname="Shear Modulus" value="25939849624"/>
+        <DENS displayname="Mass Density" value="2700"/>
+        <ALPX displayname="Thermal Expansion Coefficient" value="2.36e-005"/>
+        <KX displayname="Thermal Conductivity" value="167"/>
+        <C displayname="Specific Heat" value="896"/>
+      </physicalproperties>
+    </material>
+    <material name="AlN" description="Aluminium nitride ceramic. Datasheet check required.">
+      <physicalproperties>
+        <EX displayname="Elastic Modulus" value="330000000000"/>
+        <NUXY displayname="Poisson's Ratio" value="0.24"/>
+        <GXY displayname="Shear Modulus" value="133064516129"/>
+        <DENS displayname="Mass Density" value="3260"/>
+        <ALPX displayname="Thermal Expansion Coefficient" value="4.5e-006"/>
+        <KX displayname="Thermal Conductivity" value="170"/>
+        <C displayname="Specific Heat" value="740"/>
+      </physicalproperties>
+    </material>
+    <material name="SUS304" description="AISI 304 stainless. Datasheet check required.">
+      <physicalproperties>
+        <EX displayname="Elastic Modulus" value="193000000000"/>
+        <NUXY displayname="Poisson's Ratio" value="0.29"/>
+        <GXY displayname="Shear Modulus" value="74806201550"/>
+        <DENS displayname="Mass Density" value="8000"/>
+        <ALPX displayname="Thermal Expansion Coefficient" value="1.73e-005"/>
+        <KX displayname="Thermal Conductivity" value="16"/>
+        <C displayname="Specific Heat" value="500"/>
+      </physicalproperties>
+    </material>
+    <material name="Steel_STD" description="Generic bearing/rail steel for catalogue parts. Datasheet check required.">
+      <physicalproperties>
+        <EX displayname="Elastic Modulus" value="200000000000"/>
+        <NUXY displayname="Poisson's Ratio" value="0.29"/>
+        <GXY displayname="Shear Modulus" value="77519379845"/>
+        <DENS displayname="Mass Density" value="7800"/>
+        <ALPX displayname="Thermal Expansion Coefficient" value="1.2e-005"/>
+        <KX displayname="Thermal Conductivity" value="45"/>
+        <C displayname="Specific Heat" value="470"/>
+      </physicalproperties>
+    </material>
+    <material name="Si" description="Single-crystal silicon, isotropic approximation. Datasheet check required.">
+      <physicalproperties>
+        <EX displayname="Elastic Modulus" value="130000000000"/>
+        <NUXY displayname="Poisson's Ratio" value="0.28"/>
+        <GXY displayname="Shear Modulus" value="50781250000"/>
+        <DENS displayname="Mass Density" value="2330"/>
+        <ALPX displayname="Thermal Expansion Coefficient" value="2.6e-006"/>
+        <KX displayname="Thermal Conductivity" value="148"/>
+        <C displayname="Specific Heat" value="700"/>
+      </physicalproperties>
+    </material>
+  </classification>
+</mstns:materials>

@@ -1,0 +1,72 @@
+' TC bonder v2.1 global variables (master copy, mm)
+' Source of truth: TC_bonder_full_design_v2_1.md, section 5
+' Format: SolidWorks equations file (Tools > Equations > Link to external file)
+' --- base plate, frame ---
+"base_w"= 600
+"base_t"= 25
+"frame_out"= 560
+"frame_h"= 595
+"frame_sec"= 20
+"frame_wall"= 2
+"rail_fb_len"= 560
+"rail_lr_len"= 520
+"post_h"= 555
+"foot_d"= 12
+"foot_inset"= 10
+"quartz_t"= 5
+"panel_gap"= 1
+"panel_side_w"= 518
+"panel_side_h"= 553
+"panel_top_w"= 518
+"gasket_t"= 1
+"gasket_w"= 10
+"ret_in_leg"= 10
+"ret_in_t"= 1.5
+"ret_out_w"= 16
+"ret_out_t"= 2
+' --- pillar, lower stack ---
+"pillar_od"= 60
+"pillar_id"= 50
+"pillar_tube_h"= 120
+"fl_d"= 100
+"fl_t"= 15
+"topfl_d"= 80
+"topfl_t"= 10
+"pillar_h"= "fl_t" + "pillar_tube_h" + "topfl_t"
+"bolt_pcd"= 80
+"wp_w"= 50
+"wp_t"= 15
+"so_d"= 6
+"so_h"= 20
+"so_len"= 22
+"so_pcd"= 20
+"hb_w"= 30
+"hb_t"= 20
+"cp_t"= 5
+"sub_w"= 20
+"sub_t"= 0.8
+"chip_w"= 10
+"chip_t"= 0.5
+' --- drives ---
+"travel_x"= 60
+"travel_y"= 60
+"travel_z"= 100
+"rail_w"= 15
+"rail_h"= 15
+"rail_len"= 240
+"z_rail_len"= 240
+"blk_L"= 40
+"blk_W"= 34
+"blk_H"= 28
+"spacer_t"= 20
+"plate_xy"= 300
+"plate_t"= 15
+"win"= 130
+"screw_d"= 12
+"screw_xy_len"= 220
+"screw_z_len"= 260
+"coupling_d"= 20
+"coupling_len"= 25
+"coupling_z_len"= 20
+"motor_w"= 42
+"motor_l"= 48

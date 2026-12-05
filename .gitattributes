@@ -1,0 +1,14 @@
+# Store CAD and binary files byte-for-byte (no line-ending conversion, no diff)
+*.SLDPRT binary
+*.SLDASM binary
+*.SLDDRW binary
+*.sldprt binary
+*.sldasm binary
+*.slddrw binary
+*.sldmat binary
+*.step   binary
+*.pdf    binary
+# Macros: keep bytes identical to the source (no line-ending conversion)
+macros/**/*.bas -text
+macros/**/*.ps1 -text
+macros/**/*.py  -text

@@ -1,0 +1,7 @@
+# SolidWorks / Office lock files
+~$*
+# Backups and temporary files
+*.bak
+*.tmp
+# Local project snapshots (not part of the repo)
+tc_bonder_v2_backup/
