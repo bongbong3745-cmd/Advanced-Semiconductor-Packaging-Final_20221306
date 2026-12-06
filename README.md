@@ -113,7 +113,7 @@
 | `test/S5_*` (L25 없음), `test/S4_pick` | 이동 ±30 기준의 이전 시험, 폐기 |
 | `test/S5_L25_*`, `test/S4_pick_L25` | 최종 이동 ±25 기준 시험 (xp/xm = X +/−, yp/ym = Y +/−) |
 
-자세한 내용: `docs/00_START_HERE.md`, `cad/README.md`, `docs/ADDON_REPORT.md`.
+자세한 내용: `docs/00_START_HERE.md`, `cad/README.md`, [docs/ADDON_REPORT.md](docs/ADDON_REPORT.md) (CAD 변경 내역과 간섭 시험 결과).
 
 ## 설계 목표
 
