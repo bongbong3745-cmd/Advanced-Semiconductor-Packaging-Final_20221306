@@ -5,7 +5,7 @@
 | | 링크 |
 |---|---|
 | 🌐 **웹 사이트** | **[TC 본더 열변형 실험실 열기](https://claude.ai/artifact/VgU7toLGFiVjwZgFdiPmwW)** |
-| ▶ 소개 영상 | [사이트 소개 영상 (자막 포함, 7분 17초)](docs/video/TC_bonder_intro_subtitled.mp4) · [자막 전체 (시간대별)](docs/video/TC_bonder_intro_subtitles_timed.md) · [최종 시연 영상 (4K)](https://github.com/bongbong3745-cmd/Advanced-Semiconductor-Packaging-Final_20221306/releases/download/final-demo-4k/TC_bonder_demo_4K_enhanced.mp4) |
+| ▶ 소개 영상 | [사이트 소개 영상 (자막 포함, 7분 17초)](docs/video/TC_bonder_intro_subtitled.mp4) · [자막 전체 (시간대별)](docs/video/TC_bonder_intro_subtitles_timed.md) · [최종 시연 영상 (4K, 222 MB, 릴리스에서 내려받아 재생)](https://github.com/bongbong3745-cmd/Advanced-Semiconductor-Packaging-Final_20221306/releases/tag/final-demo-4k) |
 | 📄 보고서 | [Report_TC_bonder_site.pdf](docs/report/Report_TC_bonder_site.pdf) |
 
 사이트 사용 방법은 [README.md의 "사이트 사용 방법"](README.md#%EC%82%AC%EC%9D%B4%ED%8A%B8-%EC%82%AC%EC%9A%A9-%EB%B0%A9%EB%B2%95)을 보세요.
