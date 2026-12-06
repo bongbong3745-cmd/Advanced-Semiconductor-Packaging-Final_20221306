@@ -12,7 +12,7 @@
 | **[웹 실험실 열기](https://claude.ai/artifact/VgU7toLGFiVjwZgFdiPmwW)** | 3D 장비 동작, 소재별 정렬 결과, 생산성 추정 |
 | [기술 보고서 PDF](docs/report/Report_TC_bonder_site.pdf) | 설계 목적, 해석, 웹 실험 결과와 한계 |
 | [소개 영상](docs/video/TC_bonder_intro_subtitled.mp4) · [시간대별 자막](docs/video/TC_bonder_intro_subtitles_timed.md) | 장비와 사이트 사용 안내 · 7분 17초 |
-| [최종 시연 영상](docs/video/TC_bonder_demo.mp4) | TC 본더 최종 시연 |
+| [최종 시연 영상 (4K)](https://github.com/bongbong3745-cmd/Advanced-Semiconductor-Packaging-Final_20221306/releases/download/final-demo-4k/TC_bonder_demo_4K_enhanced.mp4) | TC 본더 최종 시연 |
 | [최종 SolidWorks 어셈블리](cad/addon/tc_bonder_assy_addon.SLDASM) · [파일 안내](00_START_HERE.md) | 전체 장비 모델과 부품 구조 |
 
 ## 사이트 사용 방법
