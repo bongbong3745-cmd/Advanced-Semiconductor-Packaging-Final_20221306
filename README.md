@@ -74,3 +74,10 @@
 | `test/S5_L25_*`, `test/S4_pick_L25` | 최종 이동 ±25 기준 시험 (xp/xm = X +/−, yp/ym = Y +/−) |
 
 자세한 내용: `docs/00_START_HERE.md`, `cad/README.md`, `docs/ADDON_REPORT.md`.
+
+
+## 기말 시연 및 검증 자료
+
+- [TC 본더 웹 시뮬레이터](https://claude.ai/artifact/VgU7toLGFiVjwZgFdiPmwW) — 장비 공정과 소재 조합별 정렬 잔류 오차를 확인할 수 있습니다.
+- [기말 과제 시연 영상](%EC%B2%A8%EB%8B%A8%2B%ED%8C%A8%ED%82%A4%EC%A7%95%2B%EA%B8%B0%EB%A7%90%2B%EA%B3%BC%EC%A0%9C%20%281%29.mp4)
+- [CAD 변경 및 간섭 검증](docs/ADDON_REPORT.md) — 칩 픽업과 광학계 추가, X·Y 이동 범위 조정, 간섭 재시험 결과를 정리했습니다.
