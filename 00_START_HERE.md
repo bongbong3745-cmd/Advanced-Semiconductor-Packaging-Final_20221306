@@ -1,5 +1,21 @@
 # START HERE
 
+먼저 보세요:
+
+| | 링크 |
+|---|---|
+| 🌐 **웹 사이트** | **[TC 본더 열변형 실험실 열기](https://claude.ai/artifact/VgU7toLGFiVjwZgFdiPmwW)** |
+| ▶ 소개 영상 | [사이트 소개 영상 (자막 포함, 7분 17초)](docs/video/TC_bonder_intro_subtitled.mp4) · [자막 전체 (시간대별)](docs/video/TC_bonder_intro_subtitles_timed.md) · [최종 시연 영상](docs/video/TC_bonder_demo.mp4) |
+| 📄 보고서 | [Report_TC_bonder_site.pdf](docs/report/Report_TC_bonder_site.pdf) |
+
+사이트 사용 방법은 [README.md의 "사이트 사용 방법"](README.md#%EC%82%AC%EC%9D%B4%ED%8A%B8-%EC%82%AC%EC%9A%A9-%EB%B0%A9%EB%B2%95)을 보세요.
+
+---
+
+## 제작 증빙: SolidWorks CAD
+
+아래 SolidWorks 파일은 이 장비 설계를 직접 모델링했다는 증빙입니다 (사이트 3D 모델의 원본).
+
 > [!IMPORTANT]
 > 메인 파일 (MAIN): [cad/addon/tc_bonder_assy_addon.SLDASM](cad/addon/tc_bonder_assy_addon.SLDASM) - 최종 완성 장비. 이 파일부터 여세요.
 
@@ -84,4 +100,10 @@ cad/addon/tc_bonder_assy_addon.SLDASM          ★ 최종 전체 어셈블리
 | [cad/addon/test/](cad/addon/test/) | 간섭 시험 어셈블리 (설계 아님) |
 | [step/](step/) | STEP 내보내기 (기본 설계) |
 | [macros/](macros/) | 사용자가 직접 실행하는 매크로 (.bas, .py, .ps1) |
+| [docs/report/](docs/report/) | 최종 보고서 PDF |
+| [docs/video/](docs/video/) | 사이트 소개 영상(자막 포함), 시간대별 자막, 최종 시연 영상 |
 | [docs/](docs/) | 설계 문서, 진행 기록, 보고서, BOM, 도면 PDF, 재질 참고 |
+
+## 설계 목표
+
+변형(정렬 오차) 1 µm 이내는 설계 목표값입니다. COMSOL 5.6으로 하부 스택 열·구조 해석을 수행했으며, 사이트의 수치는 그 결과로 보정한 근사식과 교육용 가정에 따른 값입니다 (한계는 보고서 6장). 오차 예산(약 0.57 µm RSS)은 계산상 추정입니다.
